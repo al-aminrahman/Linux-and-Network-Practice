@@ -1,0 +1,7 @@
+Filesystem      Size  Used Avail Use% Mounted on
+overlay          32G   12G   19G  38% /
+tmpfs            64M     0   64M   0% /dev
+shm              64M     0   64M   0% /dev/shm
+/dev/root        29G   16G   14G  53% /vscode
+/dev/loop4       32G   12G   19G  38% /workspaces
+/dev/sdb1        44G  3.3G   39G   8% /tmp

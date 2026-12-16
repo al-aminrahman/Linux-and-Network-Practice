@@ -1,0 +1,30 @@
+top - 12:21:44 up  1:48,  0 user,  load average: 0.70, 0.74, 0.56
+Tasks:  23 total,   1 running,  22 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 15.0 us,  5.0 sy,  0.0 ni, 45.0 id, 35.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7942.2 total,    297.8 free,   2983.5 used,   5042.8 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   4958.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   1350 codespa+  20   0 1806940 170900  56488 S  10.0   2.1   0:08.96 MainThr+
+      1 codespa+  20   0    1136    568    516 S   0.0   0.0   0:00.15 docker-+
+      7 codespa+  20   0    2804   1748   1632 S   0.0   0.0   0:01.01 sh
+    188 root      20   0   12024   3136   2000 S   0.0   0.0   0:00.00 sshd
+    352 root      20   0 1828604  50796  36260 S   0.0   0.6   0:02.92 contain+
+    789 root      20   0 1959556  96632  72148 S   0.0   1.2   0:01.91 dockerd
+    812 codespa+  20   0    2804   1908   1784 S   0.0   0.0   0:00.01 sh
+    835 root      20   0    2804   1860   1748 S   0.0   0.0   0:00.00 sh
+   1340 codespa+  20   0    2808   1988   1872 S   0.0   0.0   0:00.00 sh
+   1430 codespa+  20   0   17.9g 392044  65424 S   0.0   4.8   0:59.35 MainThr+
+   1531 codespa+  20   0 1663312  61044  43504 S   0.0   0.8   0:00.65 MainThr+
+   1542 codespa+  20   0   17.7g 165880  62304 S   0.0   2.0   0:05.06 MainThr+
+   2079 codespa+  20   0 1544036  84348  50836 S   0.0   1.0   0:05.38 MainThr+
+   2109 codespa+  20   0 1356364 132036 105884 S   0.0   1.6   0:01.94 copilot+
+   2227 codespa+  20   0 1505464  82352  50100 S   0.0   1.0   0:00.39 MainThr+
+   2282 codespa+  20   0    2804   1776   1664 S   0.0   0.0   0:00.00 sh
+   2321 root      20   0    2804   1828   1720 S   0.0   0.0   0:00.00 sh
+   3145 codespa+  20   0   13032   9448   3752 S   0.0   0.1   0:00.20 bash
+  33078 codespa+  20   0    2808   1780   1672 S   0.0   0.0   0:00.00 sh
+  33079 codespa+  20   0    7748   3624   3300 S   0.0   0.0   0:00.00 cpuUsag+
+  33083 codespa+  20   0    6120   2100   1988 S   0.0   0.0   0:00.00 sleep
+  33084 codespa+  20   0    6116   2048   1932 S   0.0   0.0   0:00.00 sleep
+  33126 codespa+  20   0   12372   5600   3472 R   0.0   0.1   0:00.00 top
