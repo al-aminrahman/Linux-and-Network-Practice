@@ -3,6 +3,40 @@
 ## About
 This repository documents my hands-on Linux practice for AWS Cloud Engineering.  
 I am focusing on real-world server administration, troubleshooting, and security tasks that are required to manage EC2 instances, Lambda environments, and cloud-native infrastructure.
+## Project Structure
+.
+├── 01-linux-basics
+│   └── permissions-and-ssh.md
+├── 02-process-management
+│   ├── cpu-spike
+│   │   ├── analysis.md
+│   │   ├── busy.log
+│   │   ├── df_h.txt
+│   │   ├── free_h.txt
+│   │   ├── top10mem.txt
+│   │   └── top_output.txt
+│   └── systemd-analysis.md
+├── 03-networking
+│   └── connectivity
+│       ├── dns_test.txt
+│       ├── ip_addr.txt
+│       ├── listening_ports.txt
+│       ├── localhost_test.txt
+│       ├── network-analysis.md
+│       ├── server.pid
+│       └── tracepath.txt
+├── 04-storage
+│   ├── disk-management.md
+│   └── disk-usage.txt
+├── 05-cpu
+│   ├── cpu-analysis.md
+│   ├── cpu-load.txt
+│   ├── cpu-specs.txt
+│   └── cpu-usage.txt
+├── 06-logs
+│   ├── app.log
+│   └── log-analysis.md
+└── README.md
 
 ## What I'm Learning
 - File system navigation and permissions
