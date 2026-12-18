@@ -1,0 +1,15 @@
+top - 18:49:19 up  3:16,  1 user,  load average: 0.00, 0.03, 0.03
+Tasks:  43 total,   1 running,  42 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.6 us,  0.6 sy,  0.0 ni, 98.3 id,  0.0 wa,  0.0 hi,  0.6 si,  0.0 st 
+MiB Mem :   7601.8 total,   6475.4 free,    982.0 used,    295.9 buff/cache     
+MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   6619.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    620 alamin    20   0 9957.5m 174636  58600 S  27.3   2.2   3:22.28 MainThr+
+  52861 alamin    20   0    8168   5644   3636 R   9.1   0.1   0:00.01 top
+      1 root      20   0   24652  15244  10952 S   0.0   0.2   0:04.10 systemd
+      2 root      20   0    3836   2416   2280 S   0.0   0.0   0:00.01 init-sy+
+      3 root      20   0    3696   2104   2004 S   0.0   0.0   0:00.00 init-wa+
+     10 root      20   0    3836   2176   2068 S   0.0   0.0   0:00.00 init
+     50 root      19  -1   50672  18020  16700 S   0.0   0.2   0:00.52 systemd+
+     85 systemd+  20   0   22416  14392  11900 S   0.0   0.2   0:00.14 systemd+
