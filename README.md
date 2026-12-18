@@ -4,7 +4,7 @@
 This repository documents my hands-on Linux practice for AWS Cloud Engineering.  
 I am focusing on real-world server administration, troubleshooting, and security tasks that are required to manage EC2 instances, Lambda environments, and cloud-native infrastructure.
 ## Project Structure
-.
+'''.
 ├── 01-linux-basics
 │   └── permissions-and-ssh.md
 ├── 02-process-management
@@ -37,7 +37,7 @@ I am focusing on real-world server administration, troubleshooting, and security
 │   ├── app.log
 │   └── log-analysis.md
 └── README.md
-
+'''
 ## What I'm Learning
 - File system navigation and permissions
 - Process management (ps, top, kill)
