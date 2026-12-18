@@ -1,0 +1,9 @@
+2026-12-18 10:00:01 INFO: System boot complete.
+2026-12-18 10:00:05 INFO: Service 'web-server' started on port 80.
+2026-12-18 10:01:10 DEBUG: Heartbeat sent.
+2026-12-18 10:05:22 WARNING: High memory usage detected.
+2026-12-18 10:10:01 ERROR: Database connection timeout.
+2026-12-18 10:10:02 INFO: Retrying connection...
+2026-12-18 10:10:05 ERROR: Database connection timeout.
+2026-12-18 10:15:00 INFO: User 'alamin' logged in from 192.168.1.5
+2026-12-18 10:20:45 CRITICAL: Kernel panic - disk I/O failure.
