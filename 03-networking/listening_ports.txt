@@ -1,0 +1,7 @@
+State  Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                              
+LISTEN 0      511         127.0.0.1:37713      0.0.0.0:*    users:(("MainThread",pid=711,fd=22))
+LISTEN 0      511         127.0.0.1:23258      0.0.0.0:*    users:(("MainThread",pid=795,fd=30))
+LISTEN 0      4096       127.0.0.54:53         0.0.0.0:*                                        
+LISTEN 0      4096    127.0.0.53%lo:53         0.0.0.0:*                                        
+LISTEN 0      1000   10.255.255.254:53         0.0.0.0:*                                        
+LISTEN 0      511         127.0.0.1:44295      0.0.0.0:*    users:(("MainThread",pid=795,fd=32))
